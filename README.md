@@ -22,9 +22,12 @@ The movement_manager is the lifecycle node. It assists with safe state transitio
 
 ### Initializing the publisher node
 <img width="944" height="334" alt="Screenshot from 2026-12-10 16-03-40" src="https://github.com/user-attachments/assets/523c8a59-2f26-41d4-8712-2548bbdd8c19" />
+- The node broadcasts the instruction to move the robot forward
 
 ### Initializing the subscriber node
 <img width="1031" height="334" alt="Screenshot from 2026-12-10 16-04-27" src="https://github.com/user-attachments/assets/01b369ed-5bd9-4722-a03d-d8bfdae5015a" />
+- The subscriber receives the command and responds by executing the instruction
 
 ### Manager node's overseeing the instruction exchange
 <img width="897" height="860" alt="Screenshot from 2026-12-10 16-05-54" src="https://github.com/user-attachments/assets/e5fef7a8-c89d-445e-aa8d-8f14f0c90154" />
+- The manager node keeps track of process states as the subscriber and publisher interact
