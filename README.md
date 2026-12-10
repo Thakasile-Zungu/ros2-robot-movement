@@ -21,11 +21,10 @@ The movement_manager is the lifecycle node. It assists with safe state transitio
 <img width="1079" height="405" alt="Screenshot from 2026-12-10 15-56-59" src="https://github.com/user-attachments/assets/2b013410-54e8-4054-8ff0-0a0859513bf5" />
 
 ## Initializing the publisher node
-<img width="944" height="351" alt="Screenshot from 2026-12-10 16-02-05" src="https://github.com/user-attachments/assets/a8f20bd3-b94e-469c-9099-56e37581375e" />
+<img width="944" height="334" alt="Screenshot from 2026-12-10 16-03-40" src="https://github.com/user-attachments/assets/523c8a59-2f26-41d4-8712-2548bbdd8c19" />
 
 ## Initializing the subscriber node
-<img width="944" height="351" alt="Screenshot from 2026-12-10 16-02-35" src="https://github.com/user-attachments/assets/ae996d73-6a96-44f2-bb39-f0eeef285366" />
-
-<img width="944" height="334" alt="Screenshot from 2026-12-10 16-03-40" src="https://github.com/user-attachments/assets/523c8a59-2f26-41d4-8712-2548bbdd8c19" />
 <img width="1031" height="334" alt="Screenshot from 2026-12-10 16-04-27" src="https://github.com/user-attachments/assets/01b369ed-5bd9-4722-a03d-d8bfdae5015a" />
+
+### Manager node's overseeing the instruction exchange
 <img width="897" height="860" alt="Screenshot from 2026-12-10 16-05-54" src="https://github.com/user-attachments/assets/e5fef7a8-c89d-445e-aa8d-8f14f0c90154" />
