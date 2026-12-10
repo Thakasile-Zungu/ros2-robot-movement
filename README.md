@@ -17,13 +17,13 @@ The movement_subscriber is a the listener node. It is subscribed to the movement
 The movement_manager is the lifecycle node. It assists with safe state transitions as the hardware and resources startup and continue to task execution. It ensures the system starts up, executes and shuts down safely and cleanly.
 
 # Visuals
-## Initializing the manager node
+### Initializing the manager node
 <img width="1079" height="405" alt="Screenshot from 2026-12-10 15-56-59" src="https://github.com/user-attachments/assets/2b013410-54e8-4054-8ff0-0a0859513bf5" />
 
-## Initializing the publisher node
+### Initializing the publisher node
 <img width="944" height="334" alt="Screenshot from 2026-12-10 16-03-40" src="https://github.com/user-attachments/assets/523c8a59-2f26-41d4-8712-2548bbdd8c19" />
 
-## Initializing the subscriber node
+### Initializing the subscriber node
 <img width="1031" height="334" alt="Screenshot from 2026-12-10 16-04-27" src="https://github.com/user-attachments/assets/01b369ed-5bd9-4722-a03d-d8bfdae5015a" />
 
 ### Manager node's overseeing the instruction exchange
